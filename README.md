@@ -3,7 +3,7 @@
 Bench instruments in the browser. SerialBench reads the RDTech TC66C USB-C meter, runs power bank capacity tests and controls the RDTech DPS3005 power supply.
 It uses the Web Serial API. It needs no server and no build step.
 
-Online version: <https://mival.github.io/tc66-web-app/>. You can also open `index.html` from a local folder.
+Online version: <https://tc66.vonavkovi.cz/>. You can also open `index.html` from a local folder.
 The start page (`index.html`) links to each tool.
 
 ## Features
